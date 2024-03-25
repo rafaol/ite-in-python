@@ -28,7 +28,9 @@ Estimated quantities:
 - code: [zip](https://bitbucket.org/szzoli/ite-in-python/downloads/ITE-1.1_code.zip), [tar.bz2](https://bitbucket.org/szzoli/ite-in-python/downloads/ITE-1.1_code.tar.bz2),
 - documentation: [pdf](https://bitbucket.org/szzoli/ite-in-python/downloads/ITE-1.1_documentation.pdf).
 
-**Note**: the evolution of the code is briefly summarized in CHANGELOG.txt.
+**Notes**
+* The evolution of the code is briefly summarized in CHANGELOG.txt.
+* This is a fork of the [original repository](https://bitbucket.org/szzoli/ite-in-python) by Zoltán Szabó. The main modification compared to the original is the addition of a `setup.py` script for installation.
 
 * * *
 
