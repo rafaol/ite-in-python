@@ -1,7 +1,7 @@
 import os
 import codecs
 
-from setuptools import setup
+from setuptools import setup, find_packages
 
 PROJECT_ROOT = os.path.dirname(os.path.realpath(__file__))
 REQUIREMENTS_FILE = os.path.join(PROJECT_ROOT, "requirements.txt")
@@ -23,9 +23,9 @@ setup(
     license="GPL-3.0-only",
     version="1.1",
     description="Information Theoretical Estimators in Python",
-    author=u"Zoltán Szabó",
+    author="Zoltán Szabó",
     url="https://bitbucket.org/szzoli/ite-in-python/",
-    packages=["ite"],
+    packages=find_packages(include=["ite", "ite.*"]),
     install_requires=get_requirements(),
     long_description=get_long_description(),
     long_description_content_type="text/markdown",
