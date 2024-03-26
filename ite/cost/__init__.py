@@ -51,7 +51,7 @@ from .meta_h_cond import BcondHShannon_HShannon
 from .meta_i_cond import BcondIShannon_HShannon
 
 
-from .x_factory import co_factory
+# from .x_factory import co_factory
 
 # explicitly tilt "from X import *" type importing:
 __all__ = []
